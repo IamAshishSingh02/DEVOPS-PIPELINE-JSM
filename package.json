@@ -1,0 +1,21 @@
+{
+  "name": "devops-pipeline-jsm",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IamAshishSingh02/DEVOPS-PIPELINE-JSM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IamAshishSingh02/DEVOPS-PIPELINE-JSM/issues"
+  },
+  "homepage": "https://github.com/IamAshishSingh02/DEVOPS-PIPELINE-JSM#readme",
+  "description": ""
+}
